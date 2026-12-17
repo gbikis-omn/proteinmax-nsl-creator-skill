@@ -1,0 +1,60 @@
+{
+ "code": "NL01_Paketa_Immortal",
+ "title": "NL01 Πακέτα Immortal",
+ "utm": "nl01_paketa",
+ "subject": "📦 Τα πακέτα που σε βγάζουν όλο τον χειμώνα",
+ "preheader": "2x Iso Whey Zero {{price:IM2551}} · 2x Whey Protein {{price:IM9120}} · Iso Whey Zero + Epic Creatine {{price:IM3820}}",
+ "note": "Το «κερδίζεις» υπολογίζεται αυτόματα: σε σχέση με αγορά των ίδιων προϊόντων χωριστά, με τις τιμές της ημέρας που φτιάχτηκε.",
+ "blocks": [
+  {
+   "type": "hero_product",
+   "name": "Hero: Stock up σε πακέτα",
+   "kicker": "IMMORTAL NUTRITION",
+   "title1": "STOCK UP",
+   "title2": "ΣΕ ΠΑΚΕΤΑ",
+   "subtitle": "Μεγάλες συσκευασίες,\n**λιγότερα χρήματα ανά κιλό.**",
+   "images": ["IM2321", "IM2321"],
+   "badge": "2x 2KG",
+   "price_label": "2x ISO WHEY ZERO 2KG",
+   "price_id": "IM2551",
+   "price_note": "η τιμή αφορά και τις δύο συσκευασίες",
+   "cta": "ΔΕΣ ΤΑ ΠΑΚΕΤΑ →",
+   "link": "products:IM2551,IM9120,IM3820,IM1000,IM2321",
+   "alt": "Stock up σε πακέτα Immortal. 2x Iso Whey Zero 2kg {{price:IM2551}}."
+  },
+  {
+   "type": "intro",
+   "text": "Αν το shake είναι καθημερινή σου συνήθεια, το πακέτο **βγαίνει πιο συμφέρον**. Όλα είναι διαθέσιμα τώρα, με δωρεάν μεταφορικά σε όλη την Ελλάδα.",
+   "title_bar": "ΔΙΑΛΕΞΕ ΤΟ ΠΑΚΕΤΟ ΣΟΥ",
+   "link": "products:IM2551,IM9120,IM3820,IM1000,IM2321",
+   "alt": "Διάλεξε το πακέτο που σου ταιριάζει."
+  },
+  {
+   "type": "wide_card",
+   "id": "IM2551",
+   "short": "2x Immortal Iso Whey Zero 2kg",
+   "kicker": "BEST SELLER · VANILLA ή CHOCOLATE",
+   "bullets": ["27g πρωτεΐνης ανά μερίδα", "Χωρίς ζάχαρη", "4kg συνολικά"],
+   "save_vs": ["IM2321", "IM2321"],
+   "save_as": "save",
+   "btn": "ΑΠΟΚΤΗΣΕ ΤΟ →"
+  },
+  {
+   "type": "grid",
+   "items": [
+    { "id": "IM9120", "short": "2x Immortal Whey Protein 2kg", "sub": "24g πρωτεΐνης ανά μερίδα", "save_vs": ["IM8201", "IM8201"] },
+    { "id": "IM3820", "short": "Iso Whey Zero 2kg + Epic Creatine 500gr", "sub": "Πρωτεΐνη και κρεατίνη μαζί", "save_vs": ["IM2321", "IM3095"] },
+    { "id": "IM1000", "short": "3x Immortal 100% Pea Protein 750gr", "sub": "100% φυτική πρωτεΐνη αρακά" },
+    { "id": "IM2321", "short": "Immortal Iso Whey Zero 2000gr", "sub": "27g πρωτεΐνης, χωρίς ζάχαρη" }
+   ]
+  },
+  {
+   "type": "cta",
+   "note": "*Σε σχέση με την αγορά των ίδιων προϊόντων χωριστά, με τις τιμές του site. Έως εξαντλήσεως των αποθεμάτων.",
+   "line1": "ΑΝΑΚΑΛΥΨΕ ΟΛΑ ΤΑ ΠΑΚΕΤΑ",
+   "line2": "ΣΤΟ PROTEINMAX.GR",
+   "icon": "box",
+   "link": "/paketa-el/"
+  }
+ ]
+}
