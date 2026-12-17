@@ -10,6 +10,13 @@ Prices and stock are checked in Merchant Center → feed → site. Product texts
 
 ## Installation
 
+Quickest way, with git:
+```bash
+git clone https://github.com/gbikis-omn/proteinmax-nsl-creator-skill ~/.agents/skills/proteinmax_nsl_creator   # Codex
+git clone https://github.com/gbikis-omn/proteinmax-nsl-creator-skill ~/.claude/skills/proteinmax_nsl_creator   # Claude Code
+```
+Then go to step 2. Or by hand:
+
 1. Put the `proteinmax_nsl_creator` folder in:
    - **Claude Code:** `~/.claude/skills/proteinmax_nsl_creator/`
    - **Codex:** `~/.agents/skills/proteinmax_nsl_creator/`
